@@ -3,10 +3,12 @@ set -eu -o pipefail
 
 PACKAGES="iputils-ping
 jq
+kcat
 less
 lsb-release
 nano
 nmap
+openjdk-21-jre-headless
 screen"
 
 grab_thirdparty_pubkeys() {
