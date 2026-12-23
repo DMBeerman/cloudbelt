@@ -43,7 +43,7 @@ create-topic() {
 
     if [[ $1 =~ \.$ ]]; then
 	default_parts=0
-    elif [[ $1 =~ (dlq|retry) ]]; then
+    elif [[ $1 =~ (dlq|deadletter|retry) ]]; then
 	default_parts=1
     else
 	default_parts=3
