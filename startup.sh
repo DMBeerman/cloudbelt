@@ -46,7 +46,7 @@ Signed-by: /etc/apt/keyrings/microsoft.gpg" \
 }
 
 install_py_packages() {
-    pip install confluent-kafka
+    pip install confluent-kafka httpx
 }
 
 run_main() {
